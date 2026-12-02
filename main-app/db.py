@@ -6,10 +6,10 @@ import os
 import pymysql
 import pymysql.cursors
 
-DB_HOST = os.environ.get("DB_HOST", "db")
+DB_HOST = os.environ.get("DB_HOST", "127.0.0.1")
 DB_PORT = int(os.environ.get("DB_PORT", 3306))
-DB_USER = os.environ.get("DB_USER", "arcadia")
-DB_PASS = os.environ.get("DB_PASS", "arcadia_pass")
+DB_USER = os.environ.get("DB_USER", "root")
+DB_PASS = os.environ.get("DB_PASS", "")
 DB_NAME = os.environ.get("DB_NAME", "arcadia")
 
 
